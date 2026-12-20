@@ -1,0 +1,5 @@
+export { profile } from './profile.js'
+export { navigation } from './navigation.js'
+export { projects } from './projects.js'
+export { skills } from './skills.js'
+export { experience } from './experience.js'

@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --paper: 238 241 245;
+    --surface: 255 255 255;
+    --ink: 20 33 61;
+    --muted: 77 90 115;
+    --line: 201 209 222;
+    --accent: 47 91 255;
+    --accent-ink: 255 255 255;
+    --mint: 205 238 221;
+    color-scheme: light;
+  }
+
+  .dark {
+    --paper: 15 22 38;
+    --surface: 23 32 54;
+    --ink: 232 236 245;
+    --muted: 163 174 198;
+    --line: 44 56 86;
+    --accent: 127 155 255;
+    --accent-ink: 15 22 38;
+    --mint: 31 64 54;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper font-body text-[1.0625rem] leading-relaxed text-ink antialiased;
+  }
+
+  :focus-visible {
+    outline: 3px solid rgb(var(--accent));
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
